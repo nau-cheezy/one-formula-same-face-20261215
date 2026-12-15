@@ -6,7 +6,7 @@ invented character recognisable across generated images: a locked
 description block that is pasted verbatim every time, a template
 that only swaps scene, action and camera, three worked scenes, a
 reuse rule built on the first approved image as reference, and a
-short checklist for spotting drift before it compounds.
+short reject list for spotting drift before it compounds.
 
 This script is only the guard around that text. It reads
 entry.txt from its own folder, checks the formula is present and
@@ -73,11 +73,11 @@ def main() -> int:
         return 1
 
     # Both halves of the recipe must survive any edit: the named
-    # lock that gets pasted verbatim, and the CHECK line that
+    # lock that gets pasted verbatim, and the REJECT line that
     # catches drift. Losing either one breaks the formula even
     # if the character count still fits.
-    if "MINA_v1" not in entry or "CHECK:" not in entry:
-        print("formula lost its MINA_v1 lock or CHECK line", file=sys.stderr)
+    if "JUNO-LOCK" not in entry or "REJECT" not in entry:
+        print("formula lost its JUNO-LOCK or REJECT line", file=sys.stderr)
         return 1
 
     # The bounty runner names its collection folder through the

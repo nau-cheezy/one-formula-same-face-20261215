@@ -7,19 +7,20 @@
 A reusable formula for generating the same invented character in
 scene after scene, entered in make.fun's "One Formula, Same
 Face: A Reusable AI Image Recipe" bounty, worth $2 in USDC with
-a 1000-character limit. The recipe names one character, Mina
-Vale, and locks her face, hair, mole, palette and lighting in a
-block that is pasted verbatim every time; only scene, action and
-camera are allowed to change. Three worked scenes show the range
-(close-up cafe, medium rainy awning, wide market), the reuse
-rule anchors everything to the first approved image, and the
-final line is a drift checklist with its own repair: raise the
-reference weight, lower variation, redo that one scene.
+a 1000-character limit. The recipe names one character, Juno
+Park, and locks her face, hair, scar, palette and lighting in
+blocks that are pasted verbatim every time; only the bracketed
+scene, action, outfit and camera are allowed to change. Three
+proof scenes show the range (close dawn bakery, medium rainy
+tram stop, wide night market), the reuse rule anchors everything
+to the first proof image, and the final line is a reject list
+with its own repair: raise the reference, lower variation,
+simplify the pose, redo that one scene.
 
 ## The entry
 
-See `entry.txt`: 997 of 1000 characters across 5 lines — LOCK,
-TEMPLATE, 3 SCENES, REUSE, CHECK.
+See `entry.txt`: 981 of 1000 characters across 5 lines —
+JUNO-LOCK with STYLE/LIGHT, TEMPLATE, PROOF, REUSE, REJECT.
 
 ## Running it
 
@@ -28,8 +29,8 @@ python3 main.py
 ```
 
 The script reads `entry.txt` from its own folder, checks the
-formula fits 1000 characters and still carries its MINA_v1 lock
-and CHECK line, writes it verbatim to
+formula fits 1000 characters and still carries its JUNO-LOCK
+and REJECT line, writes it verbatim to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` (falling back to
 `/output/entry.txt`, mode 0644) and prints it. Standard library
 only, no network and no randomness: every run emits the same

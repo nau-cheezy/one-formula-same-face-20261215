@@ -1,5 +1,5 @@
-MINA_v1 LOCK (verbatim every time): Mina Vale, 28, oval face, amber eyes, straight brows, mole under right eye, chin-length black bob, silver streak left, fair skin. Style: flat gouache, paper grain, muted teal-rust palette. Light: soft window light camera-left, warm highlights, cool shadows, no flash.
-TEMPLATE: '[LOCK] Scene:[place]. Action:[one pose]. Wearing [outfit]+rust-red scarf. Camera:[close/medium/wide], eye-level, 4:5. Same face/hair/mole/palette/light. Negative: new person, face/hair/mole change, extra fingers, photorealism, neon, text.'
-3 SCENES (change only scene/action/camera): 1 cafe window, sipping coffee, close-up; 2 rainy awning, holding parcel, medium; 3 market stall, laughing, wide.
-REUSE: first approved image=reference; same seed/character ID; 1 variable per generation; save winner as MINA_v1, never reword lock.
-CHECK: face/eyes/mole/streak identical? light left, warm/cool? teal-rust, no color bleed? Fail→raise reference weight, lower variation, redo that scene.
+JUNO-LOCK: verbatim 'Juno Park, 34, heart-shaped face, warm tan skin, freckles over nose, brown eyes, left brow split by tiny scar, blunt copper bob to jaw, gap between front teeth.' STYLE/LIGHT: 'flat gouache, paper grain, teal shadows, rust/mustard accents; soft key light camera-left, warm skin, cool background; no flash/neon/photo.'
+TEMPLATE: [JUNO-LOCK]+[STYLE/LIGHT]+'Scene:[place]; action:[verb]; wearing [outfit]+mustard scarf; camera:[close/medium/wide], eye-level, 4:5. Negative: new/mirrored face, scar wrong side, longer hair, beauty filter, extra fingers, text.'
+PROOF: 1 close, dawn bakery, tasting croissant; 2 medium, rainy tram stop, shielding sketchbook; 3 wide, night market, laughing over lanterns. Vary only brackets.
+REUSE: #1=reference; same seed/ID; one variable/reroll; never paraphrase.
+REJECT if scar not left, freckles gone, bob below jaw, gap tooth missing, light/palette shifted. Fix: raise reference, lower variation, simplify pose, redo that scene.
